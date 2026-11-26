@@ -1,0 +1,28 @@
+          log_generator.py
+                  |
+                  |
+          Generates Fake Logs
+                  |
+                  v
+          generated_logs.txt
+                  |
+                  |
+                  v
+           Detection Engine
+                  |
+           +------+------+
+           |             |
+           v             v
+       Rule-Based     AI / ML
+       Detection    Isolation Forest
+           |             |
+           +------+------+
+                  |
+                  v
+             Alert System
+                  |
+                  v
+          Streamlit Dashboard
+                  |
+                  v
+          Security Monitoring
