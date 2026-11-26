@@ -28,3 +28,15 @@
                   |
                   v
           Security Monitoring
+
+Detection Mechanisms
+          Your project uses two detection approaches:
+          1. Rule-Based Detection
+          Checks predefined security conditions.
+          - Failed login attempts: Detects possible brute-force attacks.
+          - CPU usage > 80%: Flags possible suspicious activity or crypto-mining.
+          - Suspicious activity spikes: Identifies unusual increases in activity.
+          2. AI/ML-Based Detection – Isolation Forest
+          - Analyses system activity and metrics.
+          - Identifies unusual behaviour.
+          - Detects anomalies that may indicate potential threats.
